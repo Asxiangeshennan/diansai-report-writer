@@ -2,19 +2,35 @@
   "name": "diansai-report-writer",
   "version": "1.0.0",
   "description": "全国大学生电子设计竞赛设计报告写作助手 AI Skill",
-  "keywords": ["电赛", "NUEDC", "设计报告", "电子设计竞赛", "AI skill", "Claude Code"],
-  "homepage": "https://github.com/YOUR_USERNAME/diansai-report-writer",
-  "bugs": { "url": "https://github.com/YOUR_USERNAME/diansai-report-writer/issues" },
+  "keywords": [
+    "电赛",
+    "NUEDC",
+    "设计报告",
+    "电子设计竞赛",
+    "AI skill",
+    "Claude Code"
+  ],
+  "homepage": "https://github.com/Asxiangeshennan/diansai-report-writer",
+  "bugs": {
+    "url": "https://github.com/Asxiangeshennan/diansai-report-writer/issues"
+  },
   "license": "MIT",
-  "author": "",
+  "author": "Asxiangeshennan",
   "bin": {
     "diansai-report-writer": "./bin/install.js",
     "diansai": "./bin/install.js"
   },
-  "files": ["SKILL.md", "bin/", "LICENSE", "README.md"],
-  "engines": { "node": ">=14" },
+  "files": [
+    "SKILL.md",
+    "bin/",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_USERNAME/diansai-report-writer.git"
+    "url": "git+https://github.com/Asxiangeshennan/diansai-report-writer.git"
   }
 }
