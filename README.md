@@ -4,26 +4,19 @@
 
 ## 安装
 
-### 方式一：npx（推荐）
+### 方式一：npx 直接从 GitHub 安装（推荐）
 
 ```bash
-npx diansai-report-writer
+npx github:Asxiangeshennan/diansai-report-writer
 ```
 
 自动将 skill 安装到当前项目的 `.agents/skills/diansai-report-writer/` 目录。
 
-### 方式二：npm 全局安装
+### 方式二：Git Clone 手动安装
 
 ```bash
-npm install -g diansai-report-writer
-diansai --global
-```
-
-### 方式三：项目本地安装
-
-```bash
-npm install --save-dev diansai-report-writer
-npx diansai
+git clone https://github.com/Asxiangeshennan/diansai-report-writer.git
+# 然后将 SKILL.md 复制到你的 .agents/skills/ 或 .claude/skills/ 目录
 ```
 
 ## 使用
