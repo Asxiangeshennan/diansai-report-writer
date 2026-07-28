@@ -1,5 +1,9 @@
 # 电赛设计报告写作助手 (diansai-report-writer)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node](https://img.shields.io/badge/node-%3E%3D14-brightgreen)](https://nodejs.org)
+[![GitHub release](https://img.shields.io/github/v/release/Asxiangeshennan%2Fdiansai-report-writer)](https://github.com/Asxiangeshennan/diansai-report-writer/releases)
+
 面向全国大学生电子设计竞赛（NUEDC）设计报告撰写的 AI Skill，适用于 Claude Code、Codex CLI 等支持 `SKILL.md` 契约的 AI Agent。
 
 ## 📖 功能介绍
@@ -12,7 +16,7 @@
 - **理论分析与公式计算**：自动匹配超声波测速、阻抗测量、THD 计算等常用公式
 - **电路与程序设计**：生成电路图占位说明、软件流程图描述、核心代码片段
 - **测试结果与误差分析**：提供标准化测试表格模板和误差分析方法
-- **8 页排版约束**：严格遵循电赛报告 8 页 A4 纸限制，按推荐页数分配各章节
+- **8 页排版约束**：严格控制在 8 页 A4 纸以内（不含封面），按推荐页数分配各章节
 - **格式合规检查**：自动检查 10 项扣分点，包括密封线、个人信息、方案对比表等
 
 ### 评分权重驱动
@@ -53,6 +57,8 @@ npx github:Asxiangeshennan/diansai-report-writer
 ```
 
 此命令会自动将 Skill 安装到当前项目的 `.agents/skills/diansai-report-writer/` 目录。
+
+> **注意**：`npx github:...` 需要配置 GitHub 令牌（`GITHUB_TOKEN` 环境变量）才能避免 API 速率限制。如果遇到限流，请改用 `git clone` 方式安装。
 
 ### 方式二：npm 全局安装
 
@@ -206,6 +212,18 @@ diansai-report-writer/
 - 所有测试数据会标注"示例数据，需替换为实测值"，请勿直接使用
 - 封面及每页均不得出现学校、代码、姓名等个人信息
 - 生成的报告为草稿，需根据实际作品进行修改和完善
+
+## 🤝 贡献指南
+
+欢迎提交 Issue 和 Pull Request！
+
+1. Fork 本仓库
+2. 创建你的特性分支 (`git checkout -b feature/amazing-feature`)
+3. 提交你的改动 (`git commit -m 'Add amazing feature'`)
+4. 推送到分支 (`git push origin feature/amazing-feature`)
+5. 打开一个 Pull Request
+
+请确保你的改动经过测试，并遵循现有的代码风格。
 
 ## 📄 License
 
