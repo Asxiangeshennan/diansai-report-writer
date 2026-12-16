@@ -1,10 +1,13 @@
 # 电赛设计报告写作助手 (diansai-report-writer)
 
+[![CSDN](https://img.shields.io/badge/CSDN-配套文章-red.svg)](https://blog.csdn.net/2503_93333717/article/details/163283622)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node](https://img.shields.io/badge/node-%3E%3D14-brightgreen)](https://nodejs.org)
 [![GitHub release](https://img.shields.io/github/v/release/Asxiangeshennan%2Fdiansai-report-writer)](https://github.com/Asxiangeshennan/diansai-report-writer/releases)
 
 面向全国大学生电子设计竞赛（NUEDC）设计报告撰写的 AI Skill，适用于 Claude Code、Codex CLI 等支持 `SKILL.md` 契约的 AI Agent。
+
+> 📝 配套 CSDN 文章：[电赛设计报告写作助手（CSDN）](https://blog.csdn.net/2503_93333717/article/details/163283622)
 
 ## 📖 功能介绍
 
