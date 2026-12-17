@@ -53,15 +53,23 @@
 - npm 或 npx
 - Claude Code / Codex CLI 或其他支持 SKILL.md 的 AI Agent
 
-### 方式一：npx 直接从 GitHub 安装（推荐）
+### 方式一：npmjs / npx 直接安装（推荐，已发布 v1.0.0）
+
+npm 页面：https://www.npmjs.com/package/diansai-report-writer
+
+```bash
+npx --yes diansai-report-writer
+```
+
+此命令会自动将 Skill 安装到当前项目的 `.agents/skills/diansai-report-writer/` 目录。
+
+也可以直接从 GitHub 安装作为备选：
 
 ```bash
 npx github:Asxiangeshennan/diansai-report-writer
 ```
 
-此命令会自动将 Skill 安装到当前项目的 `.agents/skills/diansai-report-writer/` 目录。
-
-> **注意**：`npx github:...` 需要配置 GitHub 令牌（`GITHUB_TOKEN` 环境变量）才能避免 API 速率限制。如果遇到限流，请改用 `git clone` 方式安装。
+> **注意**：`npx github:...` 需要配置 GitHub 令牌（`GITHUB_TOKEN` 环境变量）才能避免 API 速率限制。如果遇到限流，请改用上面的 npmjs 版本或 `git clone` 方式安装。
 
 ### 方式二：npm 全局安装
 
