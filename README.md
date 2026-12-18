@@ -53,7 +53,7 @@
 - npm 或 npx
 - Claude Code / Codex CLI 或其他支持 SKILL.md 的 AI Agent
 
-### 方式一：npmjs / npx 直接安装（推荐，已发布 v1.0.0）
+### 方式一：npmjs / npx 直接安装（推荐，已发布 v1.0.1）
 
 npm 页面：https://www.npmjs.com/package/diansai-report-writer
 
